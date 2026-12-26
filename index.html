@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProposalPilot — Grant &amp; RFP Response Workspace</title>
+<meta name="description" content="Manage funding opportunities, extract RFP requirements, track compliance, generate proposal drafts from templates, and score submission readiness. Local rule-based automation — no external AI APIs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23312e81'/%3E%3Cpath d='M28 74 L50 26 L72 74 L50 60 Z' fill='%23f5b942'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#/dashboard">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M28 78 L50 22 L72 78 L50 62 Z" fill="currentColor"/></svg></span>
+      <span class="brand-text"><strong>ProposalPilot</strong><small>Grant &amp; RFP workspace</small></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Main"></nav>
+    <div class="sidebar-foot">
+      <p class="honest-note">Local rule-based automation. No external AI APIs, no donor-portal or email integration — submissions and reminders are recorded/copied manually.</p>
+      <p class="honest-note">Demo data is stored in this browser only (localStorage), not a shared online database.</p>
+    </div>
+  </aside>
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+      <div class="topbar-title"><h1 id="pageTitle">Dashboard</h1><p id="pageSub"></p></div>
+      <div class="topbar-actions">
+        <span class="today-chip" id="todayChip"></span>
+        <button class="btn btn-ghost" id="themeBtn" type="button">Dark mode</button>
+        <a class="btn btn-primary" href="#/opportunities?new=1">+ New Opportunity</a>
+      </div>
+    </header>
+    <main id="app" class="app" tabindex="-1"></main>
+    <footer class="footer">ProposalPilot · Dates in Asia/Dhaka · Drafts are generated locally from templates and must be reviewed before use.</footer>
+  </div>
+</div>
+<div id="modalRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
